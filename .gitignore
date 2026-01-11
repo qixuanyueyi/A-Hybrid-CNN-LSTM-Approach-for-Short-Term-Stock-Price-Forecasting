@@ -53,4 +53,4 @@ outputs/
 Thumbs.db
 
 # 数据文件（可选：如果数据太大不想上传）
-# data/archive/
+data/archive/
