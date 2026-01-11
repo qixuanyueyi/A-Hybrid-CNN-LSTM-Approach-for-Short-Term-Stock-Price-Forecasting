@@ -53,6 +53,5 @@ outputs/
 Thumbs.db
 
 # 数据文件（太大无法上传到GitHub）
-data/archive/
-data/archive.zip
+data/
 *.zip
