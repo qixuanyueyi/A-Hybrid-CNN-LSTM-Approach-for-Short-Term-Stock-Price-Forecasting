@@ -1,0 +1,23 @@
+# 基于CNN-LSTM的股价预测配置
+
+data:
+  path: data/archive/Stocks/abe.us.txt  # 使用与Kaggle示例相同的数据
+  target: Close
+  features: [Open, High, Low, Close, Volume]
+  window_size: 100        # 100天历史窗口（与Kaggle一致）
+  test_size: 0.2          # 20%测试集
+  shuffle: true           # 打乱数据（与Kaggle一致）
+  use_multifeature: false # false=单特征模式（与Kaggle一致）
+
+model:
+  cnn_filters: [64, 128, 64]  # CNN卷积核数量
+  lstm_units: 100             # BiLSTM隐藏单元
+  dropout: 0.5                # Dropout比率
+
+training:
+  epochs: 40              # 训练轮数（与Kaggle一致）
+  batch_size: 40          # 批次大小（与Kaggle一致）
+  learning_rate: 0.001    # Adam学习率
+  weight_decay: 0.0       # L2正则化
+  device: auto            # 自动选择GPU/CPU
+  seed: 42                # 随机种子
